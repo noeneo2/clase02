@@ -2,7 +2,7 @@
    CONFIGURACIÓN Y ESTADO GLOBAL
    ============================================ */
 
-const API_URL = 'http://127.0.0.1:8000';
+const API_URL = 'https://veterinaria-noelia-506160926608.europe-west1.run.app';
 
 let appState = {
     usuarioLogueado: null,
